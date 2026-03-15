@@ -1,0 +1,37 @@
+version: "3.9"
+
+services:
+  client:
+    build: ./client
+    container_name: client
+    ports:
+      - "3000:3000"
+    depends_on:
+      - user-service
+      - project-service
+      - task-service
+      - notification-service
+
+  user-service:
+    build: ./user-service
+    container_name: user-service
+    ports:
+      - "3001:3001"
+
+  project-service:
+    build: ./project-service
+    container_name: project-service
+    ports:
+      - "3002:3002"
+
+  task-service:
+    build: ./task-service
+    container_name: task-service
+    ports:
+      - "3003:3003"
+
+  notification-service:
+    build: ./notification-service
+    container_name: notification-service
+    ports:
+      - "3004:3004"

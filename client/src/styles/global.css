@@ -94,3 +94,49 @@ body {
   gap: 10px;
   flex-wrap: wrap;
 }
+
+.notifications-box {
+  margin-top: 30px;
+}
+.chat-box-container {
+  margin-top: 30px;
+}
+
+.chat-messages {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.form select {
+  padding: 10px;
+  flex: 1;
+  min-width: 220px;
+}
+.status {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.status.Pendiente {
+  background: #ffeaa7;
+  color: #b7791f;
+}
+
+.status.En-progreso {
+  background: #bee3f8;
+  color: #2b6cb0;
+}
+
+.status.Completada {
+  background: #c6f6d5;
+  color: #2f855a;
+}
